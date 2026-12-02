@@ -1,0 +1,24 @@
+# Example unit - copy to /etc/systemd/system/ and adjust the paths.  Not installed by this repo.
+[Unit]
+Description=GenLayer validator guard (one check + alerts)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Run as the user that can read the node's .env (provider keys are only parsed, never printed).
+User=genlayer
+# GLGUARD_TG_TOKEN / GLGUARD_TG_CHAT / GLGUARD_DISCORD_WEBHOOK / GLGUARD_WEBHOOK_URL live here (chmod 600).
+EnvironmentFile=-/etc/glguard/glguard.env
+Environment=GLGUARD_NODE_DIR=/opt/genlayer/node
+Environment=GLGUARD_STATE_FILE=/var/lib/glguard/state.json
+ExecStart=/usr/bin/python3 /opt/glguard/glguard.py check --alert --textfile /var/lib/node_exporter/textfile/glguard.prom
+# exit 1 (warn) and 2 (crit) are findings, already alerted on; only exit 3 (tool error) should mark the unit failed
+SuccessExitStatus=1 2
+StateDirectory=glguard
+ReadWritePaths=/var/lib/node_exporter/textfile
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+TimeoutStartSec=120

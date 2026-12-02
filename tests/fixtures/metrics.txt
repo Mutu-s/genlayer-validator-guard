@@ -1,0 +1,757 @@
+# HELP genlayer_node_blocks_behind genlayer_node_blocks_behind gauge
+# TYPE genlayer_node_blocks_behind gauge
+genlayer_node_blocks_behind{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_blocks_held genlayer_node_blocks_held gauge
+# TYPE genlayer_node_blocks_held gauge
+genlayer_node_blocks_held{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_bloom_mismatch_accepted_total genlayer_node_bloom_mismatch_accepted_total gauge
+# TYPE genlayer_node_bloom_mismatch_accepted_total gauge
+genlayer_node_bloom_mismatch_accepted_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_bloom_mismatch_entered_slow_retry_total genlayer_node_bloom_mismatch_entered_slow_retry_total gauge
+# TYPE genlayer_node_bloom_mismatch_entered_slow_retry_total gauge
+genlayer_node_bloom_mismatch_entered_slow_retry_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_bloom_mismatch_resolved_by_logs_total genlayer_node_bloom_mismatch_resolved_by_logs_total gauge
+# TYPE genlayer_node_bloom_mismatch_resolved_by_logs_total gauge
+genlayer_node_bloom_mismatch_resolved_by_logs_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_bloom_mismatch_settled_by_hash_total genlayer_node_bloom_mismatch_settled_by_hash_total gauge
+# TYPE genlayer_node_bloom_mismatch_settled_by_hash_total gauge
+genlayer_node_bloom_mismatch_settled_by_hash_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 11
+# HELP genlayer_node_bloom_mismatch_slow_retry_attempts_total genlayer_node_bloom_mismatch_slow_retry_attempts_total gauge
+# TYPE genlayer_node_bloom_mismatch_slow_retry_attempts_total gauge
+genlayer_node_bloom_mismatch_slow_retry_attempts_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_buffer_accepted_total Items a buffer accepted from its producers, by buffer name.
+# TYPE genlayer_node_buffer_accepted_total counter
+genlayer_node_buffer_accepted_total{buffer="sync-batches",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 47745
+genlayer_node_buffer_accepted_total{buffer="sync-range-targets",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 74847
+genlayer_node_buffer_accepted_total{buffer="ws-mux-inbox",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 71200
+# HELP genlayer_node_buffer_capacity Most items that can wait before the full-buffer rule applies, excluding the item in hand, by buffer name.
+# TYPE genlayer_node_buffer_capacity gauge
+genlayer_node_buffer_capacity{buffer="sync-batches",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1000
+genlayer_node_buffer_capacity{buffer="sync-range-targets",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1000
+genlayer_node_buffer_capacity{buffer="ws-mux-inbox",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 64
+# HELP genlayer_node_buffer_depth Items a buffer holds now, by buffer name: accepted from a producer and not yet taken by the consumer.
+# TYPE genlayer_node_buffer_depth gauge
+genlayer_node_buffer_depth{buffer="sync-batches",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_buffer_depth{buffer="sync-range-targets",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_buffer_depth{buffer="ws-mux-inbox",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_buffer_oldest_timestamp_seconds Time, in Unix seconds, at which a buffer accepted the oldest item it still holds, by buffer name. 0 when it holds none. The age of the oldest item is the current time minus this value.
+# TYPE genlayer_node_buffer_oldest_timestamp_seconds gauge
+genlayer_node_buffer_oldest_timestamp_seconds{buffer="sync-range-targets",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_buffer_oldest_timestamp_seconds{buffer="ws-mux-inbox",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_cache_bytes Memory, in bytes, that the values of a cache use now, by cache name: the values an evicting cache keeps in RAM, or the values in the main storage of a read-write-through cache. It is an estimate: the size of each entry and what it reaches, counted when the entry is stored, not a measure of the Go heap. A cache that keeps its values on disk publishes no value.
+# TYPE genlayer_node_cache_bytes gauge
+genlayer_node_cache_bytes{cache="block-logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 20383
+genlayer_node_cache_bytes{cache="canonical-finalized",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1648
+genlayer_node_cache_bytes{cache="pinned-calls",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 80992
+# HELP genlayer_node_cache_entries Number of values a cache keeps now, by cache name and tag. An evicting cache counts them by the tag its policy gave them, expired values that no read has dropped yet included. A read-write-through cache counts the values in its main storage, with an empty tag.
+# TYPE genlayer_node_cache_entries gauge
+genlayer_node_cache_entries{cache="block-logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",tag=""} 11
+genlayer_node_cache_entries{cache="canonical-finalized",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",tag=""} 2
+genlayer_node_cache_entries{cache="pinned-calls",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",tag=""} 320
+# HELP genlayer_node_cache_evictions_total Values a cache dropped or did not keep, by cache name and reason: expired (a read found its value past its TTL), capacity (a live value dropped to make room), oversize (a loaded value above the cache's weight bound, served but not kept) or failed (a load that failed, so nothing was kept). A value nobody read again that is dropped after its TTL is not counted.
+# TYPE genlayer_node_cache_evictions_total counter
+genlayer_node_cache_evictions_total{cache="pinned-calls",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="expired"} 18476
+# HELP genlayer_node_cache_reads_total Reads of a cache, by cache name and outcome: hit (the cache had the value), miss (it had none), shared (served by another caller's load of the same key), fallback (a read-write-through cache took the value from its fallback storage) or error (a storage call failed).
+# TYPE genlayer_node_cache_reads_total counter
+genlayer_node_cache_reads_total{cache="block-logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="hit"} 4
+genlayer_node_cache_reads_total{cache="block-logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="miss"} 11
+genlayer_node_cache_reads_total{cache="canonical-finalized",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="miss"} 2
+genlayer_node_cache_reads_total{cache="pinned-calls",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="hit"} 9
+genlayer_node_cache_reads_total{cache="pinned-calls",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="miss"} 33642
+genlayer_node_cache_reads_total{cache="pinned-calls",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="shared"} 2
+# HELP genlayer_node_consensus_submit_total Terminal outcome of each duty submission: success (executed), reverted (mined but rejected, gas still billed), or failed (never landed, no cost).
+# TYPE genlayer_node_consensus_submit_total counter
+genlayer_node_consensus_submit_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="failed"} 0
+genlayer_node_consensus_submit_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="reverted"} 0
+genlayer_node_consensus_submit_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="success"} 0
+# HELP genlayer_node_cpu_usage_percent genlayer_node_cpu_usage_percent gauge
+# TYPE genlayer_node_cpu_usage_percent gauge
+genlayer_node_cpu_usage_percent{component="genvm-llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_cpu_usage_percent{component="genvm-web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_cpu_usage_percent{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0.11829789072683017
+# HELP genlayer_node_disk_free_bytes genlayer_node_disk_free_bytes gauge
+# TYPE genlayer_node_disk_free_bytes gauge
+genlayer_node_disk_free_bytes{component="node",directory="genvm.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.479936557056e+12
+genlayer_node_disk_free_bytes{component="node",directory="keystore",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.47993655296e+12
+genlayer_node_disk_free_bytes{component="node",directory="logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.47993655296e+12
+genlayer_node_disk_free_bytes{component="node",directory="ops.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.479936557056e+12
+# HELP genlayer_node_disk_total_bytes genlayer_node_disk_total_bytes gauge
+# TYPE genlayer_node_disk_total_bytes gauge
+genlayer_node_disk_total_bytes{component="node",directory="genvm.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.9483899904e+12
+genlayer_node_disk_total_bytes{component="node",directory="keystore",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.9483899904e+12
+genlayer_node_disk_total_bytes{component="node",directory="logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.9483899904e+12
+genlayer_node_disk_total_bytes{component="node",directory="ops.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.9483899904e+12
+# HELP genlayer_node_disk_usage_bytes genlayer_node_disk_usage_bytes gauge
+# TYPE genlayer_node_disk_usage_bytes gauge
+genlayer_node_disk_usage_bytes{component="node",directory="genvm.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.1984669e+07
+genlayer_node_disk_usage_bytes{component="node",directory="keystore",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 491
+genlayer_node_disk_usage_bytes{component="node",directory="logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 3.0837006e+07
+genlayer_node_disk_usage_bytes{component="node",directory="ops.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2234
+# HELP genlayer_node_disk_usage_percent genlayer_node_disk_usage_percent gauge
+# TYPE genlayer_node_disk_usage_percent gauge
+genlayer_node_disk_usage_percent{component="node",directory="genvm.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 19.974954033276525
+genlayer_node_disk_usage_percent{component="node",directory="keystore",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 19.97495425476074
+genlayer_node_disk_usage_percent{component="node",directory="logs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 19.97495425476074
+genlayer_node_disk_usage_percent{component="node",directory="ops.db",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 19.974954033276525
+# HELP genlayer_node_event_delivery_lag_blocks genlayer_node_event_delivery_lag_blocks gauge
+# TYPE genlayer_node_event_delivery_lag_blocks gauge
+genlayer_node_event_delivery_lag_blocks{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_event_dispatch_decode_failed_total genlayer_node_event_dispatch_decode_failed_total gauge
+# TYPE genlayer_node_event_dispatch_decode_failed_total gauge
+genlayer_node_event_dispatch_decode_failed_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_event_dispatch_foreign_emitter_total genlayer_node_event_dispatch_foreign_emitter_total gauge
+# TYPE genlayer_node_event_dispatch_foreign_emitter_total gauge
+genlayer_node_event_dispatch_foreign_emitter_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_event_dispatch_unmapped_event_total genlayer_node_event_dispatch_unmapped_event_total gauge
+# TYPE genlayer_node_event_dispatch_unmapped_event_total gauge
+genlayer_node_event_dispatch_unmapped_event_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_external_message_delivery_total External messages this node's delivery calls resolved or paused, from their receipts. delivered and call_failed ran (the executor is reimbursed); paused_gas and paused_value did not run and the node retries them with backoff; cancelled_unfunded and cancelled_ceiling were cancelled and their value refunded. A paused series that keeps rising for one network means a message nobody can deliver.
+# TYPE genlayer_node_external_message_delivery_total counter
+genlayer_node_external_message_delivery_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="call_failed"} 0
+genlayer_node_external_message_delivery_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="cancelled_ceiling"} 0
+genlayer_node_external_message_delivery_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="cancelled_unfunded"} 0
+genlayer_node_external_message_delivery_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="delivered"} 0
+genlayer_node_external_message_delivery_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="paused_gas"} 0
+genlayer_node_external_message_delivery_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="paused_value"} 0
+# HELP genlayer_node_fee_claim_blocked_epochs genlayer_node_fee_claim_blocked_epochs gauge
+# TYPE genlayer_node_fee_claim_blocked_epochs gauge
+genlayer_node_fee_claim_blocked_epochs{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fee_claim_held_for_prime_total genlayer_node_fee_claim_held_for_prime_total gauge
+# TYPE genlayer_node_fee_claim_held_for_prime_total gauge
+genlayer_node_fee_claim_held_for_prime_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fee_claim_legacy_epochs genlayer_node_fee_claim_legacy_epochs gauge
+# TYPE genlayer_node_fee_claim_legacy_epochs gauge
+genlayer_node_fee_claim_legacy_epochs{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fee_claim_prepare_send_failures_total genlayer_node_fee_claim_prepare_send_failures_total gauge
+# TYPE genlayer_node_fee_claim_prepare_send_failures_total gauge
+genlayer_node_fee_claim_prepare_send_failures_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fee_claim_prepare_sends_total genlayer_node_fee_claim_prepare_sends_total gauge
+# TYPE genlayer_node_fee_claim_prepare_sends_total gauge
+genlayer_node_fee_claim_prepare_sends_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fee_claim_records_prepared_total genlayer_node_fee_claim_records_prepared_total gauge
+# TYPE genlayer_node_fee_claim_records_prepared_total gauge
+genlayer_node_fee_claim_records_prepared_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fees_operator_insufficient_funds_total Count of duty submissions rejected because the operator wallet cannot cover value + gas. A sustained increase means the operator wallet needs funding (page).
+# TYPE genlayer_node_fees_operator_insufficient_funds_total counter
+genlayer_node_fees_operator_insufficient_funds_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_fees_settlement_events_total Fee-settlement events decoded from this node's own finalize receipts. severity=alarm marks unpaid/stuck-funds failures needing action; severity=info marks normal distributions and refunds. Finalize runs under a staggered lease, so aggregate fleet-wide with sum by (network).
+# TYPE genlayer_node_fees_settlement_events_total counter
+genlayer_node_fees_settlement_events_total{event="AppealerProfitPayoutFailed",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",severity="alarm"} 0
+genlayer_node_fees_settlement_events_total{event="BatchCommandFailed",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",severity="alarm"} 0
+genlayer_node_fees_settlement_events_total{event="FeesRefunded",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",severity="info"} 0
+genlayer_node_fees_settlement_events_total{event="UnifiedFeesDistributed",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",severity="info"} 0
+genlayer_node_fees_settlement_events_total{event="ValueWithdrawalFailed",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",severity="alarm"} 0
+# HELP genlayer_node_gas_block_limit_exhausted_total Out-of-gas while the gas limit was already at the block maximum: the work cannot fit in one block and retrying will not help. Any occurrence is actionable (page).
+# TYPE genlayer_node_gas_block_limit_exhausted_total counter
+genlayer_node_gas_block_limit_exhausted_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_gas_estimation_total Outcome of each consensus duty gas estimation. A rising fallback_* share means the RPC estimator is failing and the node is guessing gas.
+# TYPE genlayer_node_gas_estimation_total counter
+genlayer_node_gas_estimation_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="fallback_block_limit"} 0
+genlayer_node_gas_estimation_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="fallback_cache"} 0
+genlayer_node_gas_estimation_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="fallback_cache_scaled"} 0
+genlayer_node_gas_estimation_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="revert"} 0
+genlayer_node_gas_estimation_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="success"} 0
+# HELP genlayer_node_gas_shortfall_total Confirmed on-chain out-of-gas: a duty tx mined but ran out of gas. Self-heals on retry with a larger limit; a sustained rate signals systematic under-estimation (warning, not page).
+# TYPE genlayer_node_gas_shortfall_total counter
+genlayer_node_gas_shortfall_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="heuristic"} 0
+genlayer_node_gas_shortfall_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="out_of_gas"} 0
+genlayer_node_gas_shortfall_total{method="finalizeTransaction",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="typed_shortfall"} 0
+# HELP genlayer_node_genvm_concurrent_executions_max genlayer_node_genvm_concurrent_executions_max gauge
+# TYPE genlayer_node_genvm_concurrent_executions_max gauge
+genlayer_node_genvm_concurrent_executions_max{component="genvm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_genvm_execution_time_seconds_total genlayer_node_genvm_execution_time_seconds_total counter
+# TYPE genlayer_node_genvm_execution_time_seconds_total counter
+genlayer_node_genvm_execution_time_seconds_total{component="genvm",mode="duty",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_genvm_execution_time_seconds_total{component="genvm",mode="gen_call",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_genvm_execution_time_seconds_total{component="genvm",mode="replay",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_genvm_execution_time_seconds_total{component="genvm",mode="self_test",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.578929948
+# HELP genlayer_node_genvm_executions genlayer_node_genvm_executions gauge
+# TYPE genlayer_node_genvm_executions gauge
+genlayer_node_genvm_executions{component="genvm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_genvm_executions_total genlayer_node_genvm_executions_total counter
+# TYPE genlayer_node_genvm_executions_total counter
+genlayer_node_genvm_executions_total{component="genvm",mode="duty",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_genvm_executions_total{component="genvm",mode="gen_call",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_genvm_executions_total{component="genvm",mode="replay",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_genvm_executions_total{component="genvm",mode="self_test",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2
+# HELP genlayer_node_genvm_permits_current genlayer_node_genvm_permits_current gauge
+# TYPE genlayer_node_genvm_permits_current gauge
+genlayer_node_genvm_permits_current{component="genvm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 32
+# HELP genlayer_node_genvm_permits_max genlayer_node_genvm_permits_max gauge
+# TYPE genlayer_node_genvm_permits_max gauge
+genlayer_node_genvm_permits_max{component="genvm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 32
+# HELP genlayer_node_head_partition_chunks_total genlayer_node_head_partition_chunks_total gauge
+# TYPE genlayer_node_head_partition_chunks_total gauge
+genlayer_node_head_partition_chunks_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_head_partition_clamp_failed_total genlayer_node_head_partition_clamp_failed_total gauge
+# TYPE genlayer_node_head_partition_clamp_failed_total gauge
+genlayer_node_head_partition_clamp_failed_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_head_partition_deferred_all_total genlayer_node_head_partition_deferred_all_total gauge
+# TYPE genlayer_node_head_partition_deferred_all_total gauge
+genlayer_node_head_partition_deferred_all_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_head_partition_deferred_blocks_total genlayer_node_head_partition_deferred_blocks_total gauge
+# TYPE genlayer_node_head_partition_deferred_blocks_total gauge
+genlayer_node_head_partition_deferred_blocks_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_health_state genlayer_node_health_state gauge
+# TYPE genlayer_node_health_state gauge
+genlayer_node_health_state{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_info genlayer_node_info gauge
+# TYPE genlayer_node_info gauge
+genlayer_node_info{address_manager="0xA79dA7c238905fD0F10298cD579B0733ad1B1d0E",commit="1e8e28531",genvm_version="v0.6.0-rc17",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",protocol_version="v0.6.0",rpc_url="https://rpc.testnet-chain.genlayer.com",staking_address="0x711d111510Af2Bb35c3929b709677a1E9f8ffce2",version="v0.6.1"} 1
+# HELP genlayer_node_latest_block genlayer_node_latest_block gauge
+# TYPE genlayer_node_latest_block gauge
+genlayer_node_latest_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 794257
+# HELP genlayer_node_log_read_blocks_total genlayer_node_log_read_blocks_total gauge
+# TYPE genlayer_node_log_read_blocks_total gauge
+genlayer_node_log_read_blocks_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reader="events"} 71206
+genlayer_node_log_read_blocks_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reader="sync"} 71205
+# HELP genlayer_node_log_reads_total genlayer_node_log_reads_total gauge
+# TYPE genlayer_node_log_reads_total gauge
+genlayer_node_log_reads_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reader="events"} 46378
+genlayer_node_log_reads_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reader="sync"} 47745
+# HELP genlayer_node_memory_peak_bytes genlayer_node_memory_peak_bytes gauge
+# TYPE genlayer_node_memory_peak_bytes gauge
+genlayer_node_memory_peak_bytes{component="genvm-llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_peak_bytes{component="genvm-web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_memory_percent genlayer_node_memory_percent gauge
+# TYPE genlayer_node_memory_percent gauge
+genlayer_node_memory_percent{component="genvm-llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_percent{component="genvm-web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_percent{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0.11216223984956741
+# HELP genlayer_node_memory_rss_bytes genlayer_node_memory_rss_bytes gauge
+# TYPE genlayer_node_memory_rss_bytes gauge
+genlayer_node_memory_rss_bytes{component="genvm-llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_rss_bytes{component="genvm-web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_rss_bytes{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.24456704e+08
+# HELP genlayer_node_memory_vms_bytes genlayer_node_memory_vms_bytes gauge
+# TYPE genlayer_node_memory_vms_bytes gauge
+genlayer_node_memory_vms_bytes{component="genvm-llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_vms_bytes{component="genvm-web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_memory_vms_bytes{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.220056576e+09
+# HELP genlayer_node_network_rx_bytes_total genlayer_node_network_rx_bytes_total counter
+# TYPE genlayer_node_network_rx_bytes_total counter
+genlayer_node_network_rx_bytes_total{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 4.386676672092e+12
+# HELP genlayer_node_network_tx_bytes_total genlayer_node_network_tx_bytes_total counter
+# TYPE genlayer_node_network_tx_bytes_total counter
+genlayer_node_network_tx_bytes_total{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 5.924036656348e+12
+# HELP genlayer_node_operator_condition_last_success_timestamp_seconds Unix timestamp of the last successful operator condition observation.
+# TYPE genlayer_node_operator_condition_last_success_timestamp_seconds gauge
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.795780248e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.795780248e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.795780237e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206212e+09
+genlayer_node_operator_condition_last_success_timestamp_seconds{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.79620618e+09
+# HELP genlayer_node_operator_condition_occurrences_total Accepted failed observations for an operator condition.
+# TYPE genlayer_node_operator_condition_occurrences_total counter
+genlayer_node_operator_condition_occurrences_total{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="chain_rpc_unreachable"} 0
+genlayer_node_operator_condition_occurrences_total{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="sync_block_unreadable"} 0
+genlayer_node_operator_condition_occurrences_total{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="sync_blocked"} 0
+genlayer_node_operator_condition_occurrences_total{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="sync_catching_up"} 0
+genlayer_node_operator_condition_occurrences_total{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="sync_lagging"} 0
+genlayer_node_operator_condition_occurrences_total{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="sync_loop_stuck"} 0
+genlayer_node_operator_condition_occurrences_total{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="websocket_disconnected"} 0
+genlayer_node_operator_condition_occurrences_total{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="validator_banned"} 0
+genlayer_node_operator_condition_occurrences_total{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="operator_balance_critical"} 4
+genlayer_node_operator_condition_occurrences_total{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="operator_balance_low"} 0
+genlayer_node_operator_condition_occurrences_total{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="prime_not_landing"} 0
+genlayer_node_operator_condition_occurrences_total{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="self_stake_below_minimum"} 2
+genlayer_node_operator_condition_occurrences_total{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="self_stake_pending"} 0
+genlayer_node_operator_condition_occurrences_total{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="events_delivery_lagging"} 0
+genlayer_node_operator_condition_occurrences_total{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="events_delivery_stalled"} 0
+genlayer_node_operator_condition_occurrences_total{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="events_router_stuck"} 0
+genlayer_node_operator_condition_occurrences_total{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="llm_request_failed"} 0
+genlayer_node_operator_condition_occurrences_total{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="web_request_failed"} 0
+genlayer_node_operator_condition_occurrences_total{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="disk_filling_up"} 0
+genlayer_node_operator_condition_occurrences_total{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="disk_space_critical"} 0
+genlayer_node_operator_condition_occurrences_total{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="disk_space_low"} 0
+genlayer_node_operator_condition_occurrences_total{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="snapshot_stale"} 0
+genlayer_node_operator_condition_occurrences_total{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="submission_ledger_unavailable"} 0
+genlayer_node_operator_condition_occurrences_total{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="submission_recovery_stalled"} 0
+genlayer_node_operator_condition_occurrences_total{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",reason="webdriver_check_failed"} 0
+# HELP genlayer_node_operator_condition_state Current operator condition state as a one-hot gauge.
+# TYPE genlayer_node_operator_condition_state gauge
+genlayer_node_operator_condition_state{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="chain.rpc",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="chain.sync",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="chain.websocket",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="consensus.ban",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="consensus.operator_funds",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="consensus.prime",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="consensus.stake",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="events.delivery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="genvm.llm",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="genvm.web",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="node.disk",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 0
+genlayer_node_operator_condition_state{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 1
+genlayer_node_operator_condition_state{condition="node.snapshot_age",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="submission.ledger",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="submission.recovery",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+genlayer_node_operator_condition_state{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="degraded"} 0
+genlayer_node_operator_condition_state{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="healthy"} 1
+genlayer_node_operator_condition_state{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="suspect"} 0
+genlayer_node_operator_condition_state{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unavailable"} 0
+genlayer_node_operator_condition_state{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="unknown"} 0
+genlayer_node_operator_condition_state{condition="webdriver.render",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",state="warning"} 0
+# HELP genlayer_node_prime_blocked_insufficient_funds genlayer_node_prime_blocked_insufficient_funds gauge
+# TYPE genlayer_node_prime_blocked_insufficient_funds gauge
+genlayer_node_prime_blocked_insufficient_funds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_processing_block genlayer_node_processing_block gauge
+# TYPE genlayer_node_processing_block gauge
+genlayer_node_processing_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 794257
+# HELP genlayer_node_replay_awaited Replay a waiting duty awaits: serial runs waiting for units (waiting), lane replay refused for units (lane_demand, 0/1), blocks duties wait for (targets).
+# TYPE genlayer_node_replay_awaited gauge
+genlayer_node_replay_awaited{kind="lane_demand",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_replay_awaited{kind="targets",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_replay_awaited{kind="waiting",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_blocks_in_flight Blocks taken by the lane scheduler and not yet committed.
+# TYPE genlayer_node_replay_blocks_in_flight gauge
+genlayer_node_replay_blocks_in_flight{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_budget_units GenVM manager permit units: the budget (total), what live and replay runs hold now, and the replay units held inside the duty reserve (lent).
+# TYPE genlayer_node_replay_budget_units gauge
+genlayer_node_replay_budget_units{kind="lent",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_replay_budget_units{kind="live",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_replay_budget_units{kind="replay",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+genlayer_node_replay_budget_units{kind="total",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 32
+# HELP genlayer_node_replay_checkpoints_rolled_back_total genlayer_node_replay_checkpoints_rolled_back_total gauge
+# TYPE genlayer_node_replay_checkpoints_rolled_back_total gauge
+genlayer_node_replay_checkpoints_rolled_back_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_last_checkpoint_bytes genlayer_node_replay_last_checkpoint_bytes gauge
+# TYPE genlayer_node_replay_last_checkpoint_bytes gauge
+genlayer_node_replay_last_checkpoint_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 134
+# HELP genlayer_node_replay_last_recovery_duration_seconds genlayer_node_replay_last_recovery_duration_seconds gauge
+# TYPE genlayer_node_replay_last_recovery_duration_seconds gauge
+genlayer_node_replay_last_recovery_duration_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_last_restored_block genlayer_node_replay_last_restored_block gauge
+# TYPE genlayer_node_replay_last_restored_block gauge
+genlayer_node_replay_last_restored_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_recovery_active genlayer_node_replay_recovery_active gauge
+# TYPE genlayer_node_replay_recovery_active gauge
+genlayer_node_replay_recovery_active{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_recovery_blocked genlayer_node_replay_recovery_blocked gauge
+# TYPE genlayer_node_replay_recovery_blocked gauge
+genlayer_node_replay_recovery_blocked{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_reorg_checks_chain_total genlayer_node_replay_reorg_checks_chain_total gauge
+# TYPE genlayer_node_replay_reorg_checks_chain_total gauge
+genlayer_node_replay_reorg_checks_chain_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1
+# HELP genlayer_node_replay_reorg_checks_window_total genlayer_node_replay_reorg_checks_window_total gauge
+# TYPE genlayer_node_replay_reorg_checks_window_total gauge
+genlayer_node_replay_reorg_checks_window_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 47744
+# HELP genlayer_node_replay_reorg_cursor_checks_total genlayer_node_replay_reorg_cursor_checks_total gauge
+# TYPE genlayer_node_replay_reorg_cursor_checks_total gauge
+genlayer_node_replay_reorg_cursor_checks_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1
+# HELP genlayer_node_replay_reorgs_observed_total genlayer_node_replay_reorgs_observed_total gauge
+# TYPE genlayer_node_replay_reorgs_observed_total gauge
+genlayer_node_replay_reorgs_observed_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_replay_retained_floor_block genlayer_node_replay_retained_floor_block gauge
+# TYPE genlayer_node_replay_retained_floor_block gauge
+genlayer_node_replay_retained_floor_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_routed_block genlayer_node_routed_block gauge
+# TYPE genlayer_node_routed_block gauge
+genlayer_node_routed_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 794257
+# HELP genlayer_node_state_discarded_versions_total genlayer_node_state_discarded_versions_total gauge
+# TYPE genlayer_node_state_discarded_versions_total gauge
+genlayer_node_state_discarded_versions_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_disk_bytes genlayer_node_state_disk_bytes gauge
+# TYPE genlayer_node_state_disk_bytes gauge
+genlayer_node_state_disk_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_pruned_versions_total genlayer_node_state_pruned_versions_total gauge
+# TYPE genlayer_node_state_pruned_versions_total gauge
+genlayer_node_state_pruned_versions_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_pruning_cutoff_block genlayer_node_state_pruning_cutoff_block gauge
+# TYPE genlayer_node_state_pruning_cutoff_block gauge
+genlayer_node_state_pruning_cutoff_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_pruning_deleted_bytes_total genlayer_node_state_pruning_deleted_bytes_total gauge
+# TYPE genlayer_node_state_pruning_deleted_bytes_total gauge
+genlayer_node_state_pruning_deleted_bytes_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_pruning_enabled genlayer_node_state_pruning_enabled gauge
+# TYPE genlayer_node_state_pruning_enabled gauge
+genlayer_node_state_pruning_enabled{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_pruning_pending_tasks genlayer_node_state_pruning_pending_tasks gauge
+# TYPE genlayer_node_state_pruning_pending_tasks gauge
+genlayer_node_state_pruning_pending_tasks{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_state_pruning_skipped_contracts_total genlayer_node_state_pruning_skipped_contracts_total gauge
+# TYPE genlayer_node_state_pruning_skipped_contracts_total gauge
+genlayer_node_state_pruning_skipped_contracts_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_streamer_outbox_entries Events the stream holds for its must-not-drop subscribers: published and not yet acknowledged by every subscriber that needs them. The outbox has no size limit, so a value that keeps rising means a subscriber stopped acknowledging.
+# TYPE genlayer_node_streamer_outbox_entries gauge
+genlayer_node_streamer_outbox_entries{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 146053
+# HELP genlayer_node_streamer_outbox_oldest_timestamp_seconds Publish time, in Unix seconds, of the oldest event the stream still holds. 0 when it holds none. The age of the oldest event is the current time minus this value.
+# TYPE genlayer_node_streamer_outbox_oldest_timestamp_seconds gauge
+genlayer_node_streamer_outbox_oldest_timestamp_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.795780248e+09
+# HELP genlayer_node_sync_consecutive_failures genlayer_node_sync_consecutive_failures gauge
+# TYPE genlayer_node_sync_consecutive_failures gauge
+genlayer_node_sync_consecutive_failures{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_sync_halted genlayer_node_sync_halted gauge
+# TYPE genlayer_node_sync_halted gauge
+genlayer_node_sync_halted{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_sync_log_range_blocks Blocks the next sync log read asks for. It starts at 201, halves when a read times out (not below 25) and doubles again after 10 reads in a row without a timeout. Below 201, the chain RPC cannot answer a full log range in time.
+# TYPE genlayer_node_sync_log_range_blocks gauge
+genlayer_node_sync_log_range_blocks{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 201
+# HELP genlayer_node_sync_log_range_splits_total Sync log reads that timed out and were read again at once as two halves. A rise with no sync failure means the node is keeping up on smaller reads; at the minimum a timeout fails the sync run.
+# TYPE genlayer_node_sync_log_range_splits_total counter
+genlayer_node_sync_log_range_splits_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_sync_preloads_queued_total History preloads the sync filter queued, one per accepted transaction it read. Each one runs unless the sync stops first. With the transaction read cache on, minus the finished ones (genlayer_node_transaction_read_cache_total{flow="sync",method="latest_accepted_with_effect"}) it is the backlog waiting for a preload worker, plus the backlogs that sync restarts dropped.
+# TYPE genlayer_node_sync_preloads_queued_total counter
+genlayer_node_sync_preloads_queued_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_sync_stuck_block genlayer_node_sync_stuck_block gauge
+# TYPE genlayer_node_sync_stuck_block gauge
+genlayer_node_sync_stuck_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_synced genlayer_node_synced gauge
+# TYPE genlayer_node_synced gauge
+genlayer_node_synced{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1
+# HELP genlayer_node_synced_block genlayer_node_synced_block gauge
+# TYPE genlayer_node_synced_block gauge
+genlayer_node_synced_block{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 794257
+# HELP genlayer_node_transact_active_pending_count genlayer_node_transact_active_pending_count gauge
+# TYPE genlayer_node_transact_active_pending_count gauge
+genlayer_node_transact_active_pending_count{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transact_chain_latest_nonce genlayer_node_transact_chain_latest_nonce gauge
+# TYPE genlayer_node_transact_chain_latest_nonce gauge
+genlayer_node_transact_chain_latest_nonce{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0
+# HELP genlayer_node_transact_chain_pending_nonce genlayer_node_transact_chain_pending_nonce gauge
+# TYPE genlayer_node_transact_chain_pending_nonce gauge
+genlayer_node_transact_chain_pending_nonce{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0
+# HELP genlayer_node_transact_dropped_nonce_count genlayer_node_transact_dropped_nonce_count gauge
+# TYPE genlayer_node_transact_dropped_nonce_count gauge
+genlayer_node_transact_dropped_nonce_count{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transact_held_head_wait_seconds genlayer_node_transact_held_head_wait_seconds gauge
+# TYPE genlayer_node_transact_held_head_wait_seconds gauge
+genlayer_node_transact_held_head_wait_seconds{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transact_nonce_desync_delta genlayer_node_transact_nonce_desync_delta gauge
+# TYPE genlayer_node_transact_nonce_desync_delta gauge
+genlayer_node_transact_nonce_desync_delta{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0
+# HELP genlayer_node_transact_nonce_gap_size genlayer_node_transact_nonce_gap_size gauge
+# TYPE genlayer_node_transact_nonce_gap_size gauge
+genlayer_node_transact_nonce_gap_size{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transact_reconcile_last_tick_age_seconds genlayer_node_transact_reconcile_last_tick_age_seconds gauge
+# TYPE genlayer_node_transact_reconcile_last_tick_age_seconds gauge
+genlayer_node_transact_reconcile_last_tick_age_seconds{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 8.226985071
+# HELP genlayer_node_transact_reconcile_tick_timeouts_total genlayer_node_transact_reconcile_tick_timeouts_total gauge
+# TYPE genlayer_node_transact_reconcile_tick_timeouts_total gauge
+genlayer_node_transact_reconcile_tick_timeouts_total{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transact_reserved_nonce genlayer_node_transact_reserved_nonce gauge
+# TYPE genlayer_node_transact_reserved_nonce gauge
+genlayer_node_transact_reserved_nonce{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transact_stuck_nonce_count genlayer_node_transact_stuck_nonce_count gauge
+# TYPE genlayer_node_transact_stuck_nonce_count gauge
+genlayer_node_transact_stuck_nonce_count{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transactions_accepted_synced_total genlayer_node_transactions_accepted_synced_total gauge
+# TYPE genlayer_node_transactions_accepted_synced_total gauge
+genlayer_node_transactions_accepted_synced_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transactions_activated_total genlayer_node_transactions_activated_total gauge
+# TYPE genlayer_node_transactions_activated_total gauge
+genlayer_node_transactions_activated_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transactions_leader_proposed_total genlayer_node_transactions_leader_proposed_total gauge
+# TYPE genlayer_node_transactions_leader_proposed_total gauge
+genlayer_node_transactions_leader_proposed_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transactions_leader_revealed_total genlayer_node_transactions_leader_revealed_total gauge
+# TYPE genlayer_node_transactions_leader_revealed_total gauge
+genlayer_node_transactions_leader_revealed_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transactions_validator_commit_total genlayer_node_transactions_validator_commit_total gauge
+# TYPE genlayer_node_transactions_validator_commit_total gauge
+genlayer_node_transactions_validator_commit_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_transactions_validator_reveal_total genlayer_node_transactions_validator_reveal_total gauge
+# TYPE genlayer_node_transactions_validator_reveal_total gauge
+genlayer_node_transactions_validator_reveal_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0
+# HELP genlayer_node_uptime_seconds genlayer_node_uptime_seconds gauge
+# TYPE genlayer_node_uptime_seconds gauge
+genlayer_node_uptime_seconds{component="node",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 425956.066964985
+# HELP genlayer_rollup_rpc_circuit_state genlayer_rollup_rpc_circuit_state gauge
+# TYPE genlayer_rollup_rpc_circuit_state gauge
+genlayer_rollup_rpc_circuit_state{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0
+# HELP genlayer_rollup_rpc_inflight_requests genlayer_rollup_rpc_inflight_requests gauge
+# TYPE genlayer_rollup_rpc_inflight_requests gauge
+genlayer_rollup_rpc_inflight_requests{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0
+# HELP genlayer_rollup_rpc_request_bytes_total genlayer_rollup_rpc_request_bytes_total counter
+# TYPE genlayer_rollup_rpc_request_bytes_total counter
+genlayer_rollup_rpc_request_bytes_total{method="batch",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 4.315261e+06
+genlayer_rollup_rpc_request_bytes_total{method="eth_blockNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 607
+genlayer_rollup_rpc_request_bytes_total{method="eth_call",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1.3317912e+07
+genlayer_rollup_rpc_request_bytes_total{method="eth_chainId",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 48
+genlayer_rollup_rpc_request_bytes_total{method="eth_getBalance",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1075
+genlayer_rollup_rpc_request_bytes_total{method="eth_getBlockByNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 3.226248e+06
+genlayer_rollup_rpc_request_bytes_total{method="eth_getCode",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 113
+genlayer_rollup_rpc_request_bytes_total{method="eth_getLogs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 2.18345607e+08
+genlayer_rollup_rpc_request_bytes_total{method="eth_getTransactionCount",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 7.329637e+06
+genlayer_rollup_rpc_request_bytes_total{method="net_version",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 510
+# HELP genlayer_rollup_rpc_request_duration_seconds genlayer_rollup_rpc_request_duration_seconds histogram
+# TYPE genlayer_rollup_rpc_request_duration_seconds histogram
+genlayer_rollup_rpc_request_duration_seconds_sum{method="batch",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 4514.921890133991
+genlayer_rollup_rpc_request_duration_seconds_count{method="batch",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 24535
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_blockNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1.904562439
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_blockNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 11
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_call",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 7488.557208175972
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_call",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 42091
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_chainId",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0.174965159
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_chainId",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_getBalance",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1.562034377
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_getBalance",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 9
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_getBlockByNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 6554.578639690023
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_getBlockByNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 36929
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_getCode",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 0.179895982
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_getCode",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_getLogs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 16910.57404967211
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_getLogs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 94138
+genlayer_rollup_rpc_request_duration_seconds_sum{method="eth_getTransactionCount",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 10046.683546591039
+genlayer_rollup_rpc_request_duration_seconds_count{method="eth_getTransactionCount",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 56799
+genlayer_rollup_rpc_request_duration_seconds_sum{method="net_version",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 1.7849490099999998
+genlayer_rollup_rpc_request_duration_seconds_count{method="net_version",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 10
+# HELP genlayer_rollup_rpc_requests_total genlayer_rollup_rpc_requests_total counter
+# TYPE genlayer_rollup_rpc_requests_total counter
+genlayer_rollup_rpc_requests_total{method="batch",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 24535
+genlayer_rollup_rpc_requests_total{method="eth_blockNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 11
+genlayer_rollup_rpc_requests_total{method="eth_call",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 42091
+genlayer_rollup_rpc_requests_total{method="eth_chainId",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 1
+genlayer_rollup_rpc_requests_total{method="eth_getBalance",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 9
+genlayer_rollup_rpc_requests_total{method="eth_getBlockByNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 36929
+genlayer_rollup_rpc_requests_total{method="eth_getCode",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 1
+genlayer_rollup_rpc_requests_total{method="eth_getLogs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 94138
+genlayer_rollup_rpc_requests_total{method="eth_getTransactionCount",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 56799
+genlayer_rollup_rpc_requests_total{method="net_version",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",status="success",status_class="2xx"} 10
+# HELP genlayer_rollup_rpc_response_bytes_total genlayer_rollup_rpc_response_bytes_total counter
+# TYPE genlayer_rollup_rpc_response_bytes_total counter
+genlayer_rollup_rpc_response_bytes_total{method="eth_blockNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 530
+genlayer_rollup_rpc_response_bytes_total{method="eth_chainId",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 44
+genlayer_rollup_rpc_response_bytes_total{method="eth_getBalance",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 175
+genlayer_rollup_rpc_response_bytes_total{method="eth_getLogs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 3.916821e+06
+genlayer_rollup_rpc_response_bytes_total{method="eth_getTransactionCount",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 2.529974e+06
+genlayer_rollup_rpc_response_bytes_total{method="net_version",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit"} 450
+# HELP genlayer_rollup_rpc_retries_total genlayer_rollup_rpc_retries_total counter
+# TYPE genlayer_rollup_rpc_retries_total counter
+genlayer_rollup_rpc_retries_total{method="eth_getBlockByNumber",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",reason="conn_reset"} 1
+genlayer_rollup_rpc_retries_total{method="eth_getLogs",network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="conduit",reason="conn_reset"} 2
+# HELP genlayer_rollup_ws_active_subscriptions genlayer_rollup_ws_active_subscriptions gauge
+# TYPE genlayer_rollup_ws_active_subscriptions gauge
+genlayer_rollup_ws_active_subscriptions{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="",subscription_type="newHeads"} 1
+# HELP genlayer_rollup_ws_connections_total genlayer_rollup_ws_connections_total counter
+# TYPE genlayer_rollup_ws_connections_total counter
+genlayer_rollup_ws_connections_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider=""} 18
+# HELP genlayer_rollup_ws_disconnections_total genlayer_rollup_ws_disconnections_total counter
+# TYPE genlayer_rollup_ws_disconnections_total counter
+genlayer_rollup_ws_disconnections_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="",reason="peer_closed"} 17
+# HELP genlayer_rollup_ws_head_seeds_total genlayer_rollup_ws_head_seeds_total counter
+# TYPE genlayer_rollup_ws_head_seeds_total counter
+genlayer_rollup_ws_head_seeds_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="current",provider="",subscription_type="newHeads"} 3632
+genlayer_rollup_ws_head_seeds_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="recovered",provider="",subscription_type="newHeads"} 18
+# HELP genlayer_rollup_ws_messages_received_total genlayer_rollup_ws_messages_received_total counter
+# TYPE genlayer_rollup_ws_messages_received_total counter
+genlayer_rollup_ws_messages_received_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider="",subscription_type="newHeads"} 71200
+# HELP genlayer_rollup_ws_mux_active_connections genlayer_rollup_ws_mux_active_connections gauge
+# TYPE genlayer_rollup_ws_mux_active_connections gauge
+genlayer_rollup_ws_mux_active_connections{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider=""} 1
+# HELP genlayer_rollup_ws_reconnections_total genlayer_rollup_ws_reconnections_total counter
+# TYPE genlayer_rollup_ws_reconnections_total counter
+genlayer_rollup_ws_reconnections_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="error",provider="",subscription_type="newHeads"} 1
+genlayer_rollup_ws_reconnections_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="success",provider="",subscription_type="newHeads"} 3650
+# HELP genlayer_rollup_ws_rpc_healthy genlayer_rollup_ws_rpc_healthy gauge
+# TYPE genlayer_rollup_ws_rpc_healthy gauge
+genlayer_rollup_ws_rpc_healthy{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",provider=""} 1
+# HELP genlayer_rollup_ws_rpc_redials_total genlayer_rollup_ws_rpc_redials_total counter
+# TYPE genlayer_rollup_ws_rpc_redials_total counter
+genlayer_rollup_ws_rpc_redials_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",outcome="success",provider=""} 4
+# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
+# TYPE go_gc_duration_seconds summary
+go_gc_duration_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",quantile="0"} 3.9603e-05
+go_gc_duration_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",quantile="0.25"} 4.7459e-05
+go_gc_duration_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",quantile="0.5"} 5.6866e-05
+go_gc_duration_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",quantile="0.75"} 6.5902e-05
+go_gc_duration_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",quantile="1"} 0.001096949
+go_gc_duration_seconds_sum{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 0.262219044
+go_gc_duration_seconds_count{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 3713
+# HELP go_gc_gogc_percent Heap size target percentage configured by the user, otherwise 100. This value is set by the GOGC environment variable, and the runtime/debug.SetGCPercent function. Sourced from /gc/gogc:percent.
+# TYPE go_gc_gogc_percent gauge
+go_gc_gogc_percent{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 100
+# HELP go_gc_gomemlimit_bytes Go runtime memory limit configured by the user, otherwise math.MaxInt64. This value is set by the GOMEMLIMIT environment variable, and the runtime/debug.SetMemoryLimit function. Sourced from /gc/gomemlimit:bytes.
+# TYPE go_gc_gomemlimit_bytes gauge
+go_gc_gomemlimit_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 9.223372036854776e+18
+# HELP go_goroutines Number of goroutines that currently exist.
+# TYPE go_goroutines gauge
+go_goroutines{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 203
+# HELP go_info Information about the Go environment.
+# TYPE go_info gauge
+go_info{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843",version="go1.26.11"} 1
+# HELP go_memstats_alloc_bytes Number of bytes allocated in heap and currently in use. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_alloc_bytes gauge
+go_memstats_alloc_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.53633824e+08
+# HELP go_memstats_alloc_bytes_total Total number of bytes allocated in heap until now, even if released already. Equals to /gc/heap/allocs:bytes.
+# TYPE go_memstats_alloc_bytes_total counter
+go_memstats_alloc_bytes_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 6.877591876e+10
+# HELP go_memstats_buck_hash_sys_bytes Number of bytes used by the profiling bucket hash table. Equals to /memory/classes/profiling/buckets:bytes.
+# TYPE go_memstats_buck_hash_sys_bytes gauge
+go_memstats_buck_hash_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 3.004376e+06
+# HELP go_memstats_frees_total Total number of heap objects frees. Equals to /gc/heap/frees:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_frees_total counter
+go_memstats_frees_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.03355978e+08
+# HELP go_memstats_gc_sys_bytes Number of bytes used for garbage collection system metadata. Equals to /memory/classes/metadata/other:bytes.
+# TYPE go_memstats_gc_sys_bytes gauge
+go_memstats_gc_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 7.103424e+06
+# HELP go_memstats_heap_alloc_bytes Number of heap bytes allocated and currently in use, same as go_memstats_alloc_bytes. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_heap_alloc_bytes gauge
+go_memstats_heap_alloc_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.53633824e+08
+# HELP go_memstats_heap_idle_bytes Number of heap bytes waiting to be used. Equals to /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_idle_bytes gauge
+go_memstats_heap_idle_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 6.5568768e+08
+# HELP go_memstats_heap_inuse_bytes Number of heap bytes that are in use. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes
+# TYPE go_memstats_heap_inuse_bytes gauge
+go_memstats_heap_inuse_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.68689664e+08
+# HELP go_memstats_heap_objects Number of currently allocated objects. Equals to /gc/heap/objects:objects.
+# TYPE go_memstats_heap_objects gauge
+go_memstats_heap_objects{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.191524e+06
+# HELP go_memstats_heap_released_bytes Number of heap bytes released to OS. Equals to /memory/classes/heap/released:bytes.
+# TYPE go_memstats_heap_released_bytes gauge
+go_memstats_heap_released_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 6.54155776e+08
+# HELP go_memstats_heap_sys_bytes Number of heap bytes obtained from system. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes + /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_sys_bytes gauge
+go_memstats_heap_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 8.24377344e+08
+# HELP go_memstats_last_gc_time_seconds Number of seconds since 1970 of last garbage collection.
+# TYPE go_memstats_last_gc_time_seconds gauge
+go_memstats_last_gc_time_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.796206101024155e+09
+# HELP go_memstats_mallocs_total Total number of heap objects allocated, both live and gc-ed. Semantically a counter version for go_memstats_heap_objects gauge. Equals to /gc/heap/allocs:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_mallocs_total counter
+go_memstats_mallocs_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.04547502e+08
+# HELP go_memstats_mcache_inuse_bytes Number of bytes in use by mcache structures. Equals to /memory/classes/metadata/mcache/inuse:bytes.
+# TYPE go_memstats_mcache_inuse_bytes gauge
+go_memstats_mcache_inuse_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 36736
+# HELP go_memstats_mcache_sys_bytes Number of bytes used for mcache structures obtained from system. Equals to /memory/classes/metadata/mcache/inuse:bytes + /memory/classes/metadata/mcache/free:bytes.
+# TYPE go_memstats_mcache_sys_bytes gauge
+go_memstats_mcache_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 48216
+# HELP go_memstats_mspan_inuse_bytes Number of bytes in use by mspan structures. Equals to /memory/classes/metadata/mspan/inuse:bytes.
+# TYPE go_memstats_mspan_inuse_bytes gauge
+go_memstats_mspan_inuse_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.80848e+06
+# HELP go_memstats_mspan_sys_bytes Number of bytes used for mspan structures obtained from system. Equals to /memory/classes/metadata/mspan/inuse:bytes + /memory/classes/metadata/mspan/free:bytes.
+# TYPE go_memstats_mspan_sys_bytes gauge
+go_memstats_mspan_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 4.3248e+06
+# HELP go_memstats_next_gc_bytes Number of heap bytes when next garbage collection will take place. Equals to /gc/heap/goal:bytes.
+# TYPE go_memstats_next_gc_bytes gauge
+go_memstats_next_gc_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.6386849e+08
+# HELP go_memstats_other_sys_bytes Number of bytes used for other system allocations. Equals to /memory/classes/other:bytes.
+# TYPE go_memstats_other_sys_bytes gauge
+go_memstats_other_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.962472e+06
+# HELP go_memstats_stack_inuse_bytes Number of bytes obtained from system for stack allocator in non-CGO environments. Equals to /memory/classes/heap/stacks:bytes.
+# TYPE go_memstats_stack_inuse_bytes gauge
+go_memstats_stack_inuse_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 6.094848e+06
+# HELP go_memstats_stack_sys_bytes Number of bytes obtained from system for stack allocator. Equals to /memory/classes/heap/stacks:bytes + /memory/classes/os-stacks:bytes.
+# TYPE go_memstats_stack_sys_bytes gauge
+go_memstats_stack_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 6.094848e+06
+# HELP go_memstats_sys_bytes Number of bytes obtained from system. Equals to /memory/classes/total:byte.
+# TYPE go_memstats_sys_bytes gauge
+go_memstats_sys_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 8.4791548e+08
+# HELP go_sched_gomaxprocs_threads The current runtime.GOMAXPROCS setting, or the number of operating system threads that can execute user-level Go code simultaneously. Sourced from /sched/gomaxprocs:threads.
+# TYPE go_sched_gomaxprocs_threads gauge
+go_sched_gomaxprocs_threads{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 16
+# HELP go_threads Number of OS threads created.
+# TYPE go_threads gauge
+go_threads{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 23
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 503.92
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.048576e+06
+# HELP process_network_receive_bytes_total Number of bytes received by the process over the network.
+# TYPE process_network_receive_bytes_total counter
+process_network_receive_bytes_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 9.180202405684e+12
+# HELP process_network_transmit_bytes_total Number of bytes sent by the process over the network.
+# TYPE process_network_transmit_bytes_total counter
+process_network_transmit_bytes_total{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 5.470323370578e+12
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 56
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.23264768e+08
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.79578023492e+09
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 2.220056576e+09
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# TYPE process_virtual_memory_max_bytes gauge
+process_virtual_memory_max_bytes{network="clarke",node="0xD15DDF75A32A13c6D6A9bA1FD7b93b37a4F76843"} 1.8446744073709552e+19
+# HELP promhttp_metric_handler_requests_in_flight Current number of scrapes being served.
+# TYPE promhttp_metric_handler_requests_in_flight gauge
+promhttp_metric_handler_requests_in_flight 1
+# HELP promhttp_metric_handler_requests_total Total number of scrapes by HTTP status code.
+# TYPE promhttp_metric_handler_requests_total counter
+promhttp_metric_handler_requests_total{code="200"} 4
+promhttp_metric_handler_requests_total{code="500"} 0
+promhttp_metric_handler_requests_total{code="503"} 0

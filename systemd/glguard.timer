@@ -1,0 +1,12 @@
+# Example timer - runs glguard.service every 5 minutes.
+[Unit]
+Description=Run the GenLayer validator guard every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=15s
+RandomizedDelaySec=20s
+
+[Install]
+WantedBy=timers.target

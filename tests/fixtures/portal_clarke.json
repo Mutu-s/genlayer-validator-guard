@@ -1,0 +1,68 @@
+{
+ "wallets": [
+  {
+   "id": 266,
+   "address": "0xd15ddf75a32a13c6d6a9ba1fd7b93b37a4f76843",
+   "network": "clarke",
+   "status": "inactive",
+   "operator_address": "0xc577ed50989b986f65e2fc67a08dae5c068bc729",
+   "operator_user": {
+    "id": 83202,
+    "name": "0xHub",
+    "address": "0xc612...1a96",
+    "profile_image_url": "",
+    "visible": true
+   },
+   "explorer_url": "https://scan.testnet-chain.genlayer.com",
+   "v_stake": "42000000000000000000000",
+   "d_stake": "0",
+   "moniker": "0xHub",
+   "logo_uri": "https://www.0xhub.xyz/images/0xhub-validator.png",
+   "created_at": "2026-11-27T11:51:29.776811Z",
+   "updated_at": "2026-11-30T20:51:48.231708Z"
+  },
+  {
+   "id": 297,
+   "address": "0x6f5dcbb93f502e20753cf3d0ed816d45578a971a",
+   "network": "clarke",
+   "status": "inactive",
+   "operator_address": "0x5dfbeca2c7d4855961124b954dd93feff30cca66",
+   "operator_user": null,
+   "explorer_url": "https://scan.testnet-chain.genlayer.com",
+   "v_stake": "88000000000000000000",
+   "d_stake": "0",
+   "moniker": "",
+   "logo_uri": "",
+   "created_at": "2026-12-02T07:46:45.880818Z",
+   "updated_at": "2026-12-02T07:46:45.880831Z"
+  },
+  {
+   "id": 296,
+   "address": "0xe4e644f82a63d0691cddc94ce72c53d567cdff86",
+   "network": "clarke",
+   "status": "inactive",
+   "operator_address": "0x25fec38a44fa78b2043f008e096fd364150041a7",
+   "operator_user": {
+    "id": 81009,
+    "name": "green_dot",
+    "address": "0xe9ae...230c",
+    "profile_image_url": "",
+    "visible": true
+   },
+   "explorer_url": "https://scan.testnet-chain.genlayer.com",
+   "v_stake": "51000000000000000001",
+   "d_stake": "0",
+   "moniker": "",
+   "logo_uri": "",
+   "created_at": "2026-12-02T05:11:46.582906Z",
+   "updated_at": "2026-12-02T10:01:47.740168Z"
+  }
+ ],
+ "stats": {
+  "total": 40,
+  "active": 0,
+  "quarantined": 0,
+  "banned": 0,
+  "inactive": 40
+ }
+}
